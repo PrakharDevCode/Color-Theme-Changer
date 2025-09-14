@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+:root{
+    --primary-color : rgb(31,108,175)
+}
+html,body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.themes{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    /* background-color: antiquewhite; */
+    padding: 100px;
+    height: 50vh;
+    width: 50vw;
+    align-items: center;
+    border: 2px solid var(--primary-color);
+    justify-content: center;
+}
+.first .themes h1{
+    border: 1px solid var(--primary-color);
+    padding: 10px;
+    color: var(--primary-color);
+}
+.first1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+h3{
+    font-size: 30px;
+    color: var(--primary-color);
+}
+.multithemes{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    
+}
+.Light{
+    padding: 30px 20px;
+    border: 1px solid var(--primary-color);
+    border-radius: 20px;
+    color: var(--primary-color);
+    
+}
+.Light:hover{
+    cursor: pointer;
+}
+.Light h4{
+    font-size: 20px;
+}
+.first2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.multicolor{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.multicolor div{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    cursor: pointer;
+    position: relative;
+}
+.multicolor .Blue{
+    background-color: rgb(31, 108, 175);
+}
+.multicolor .Red{
+    background-color: red;
+}
+.multicolor .Green{
+    background-color: green;
+}
+.multicolor .Orange{
+    background-color: orange;
+}
+.multicolor .Pink{
+    background-color: pink;
+}
+.multicolor div.selected::after{
+    content: "✔";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+body.light-theme{
+    background-color: white;
+    color: black;
+    
+}
+body.dark-theme{
+    background-color: black;
+    color: white;
+}
